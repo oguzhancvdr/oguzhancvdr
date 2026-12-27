@@ -10,11 +10,11 @@ so I always keep myself updated and constantly learning.
 Focused on improving web and mobile application performance, user experience and SEO.
 
 ### What I'm using? 🛠  
-I prefer React, LWC & React Native for web/mobile front-end, Node.js technologies for back-end development.
+I prefer React, LWC & React Native for web/mobile front-end, Node.js and Java technologies for back-end development.
 <br/>
 
 - 🔭 I’m currently working on React - Typescript
-- 🌱 I’m currently learning AI and nodejs
+- 🌱 I’m currently learning Java
 - 👯 I’m looking to collaborate on open source projects
 - 💬 Ask me about anything
 
